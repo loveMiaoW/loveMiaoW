@@ -38,10 +38,13 @@ Two steps to understand how a system works:
 [导航栏目](https://8.130.91.44/)
 
 一些有趣的项目
-- [noteServer](https://github.com/loveMiaoW/noteServer)
+- [hexo-theme-lovemiaow](https://github.com/loveMiaoW/hexo-theme-lovemiaow)
 
-我的博客所有代码都在这里，文章都是 .md，整个博客几乎是静态的，服务端只提供了从文件系统生成侧栏结构的接口。
-文章托管在白嫖的阿里云服务器上，用[这个脚本](https://github.com/loveMiaoW/aboutGit)自动推送，服务端会定时拉取。
+基于 Hexo 的 Docute 风格笔记主题。文章使用 .md 编写，支持按年份自动分组侧边栏、归档、分类、标签、深浅色切换、Canvas 动态背景，以及表格、代码块、任务清单和 Obsidian 提示块等 Markdown 格式。
+
+博客源码使用 `master` 分支维护，通过 GitHub Actions 自动构建并部署到 GitHub Pages，也可以安装为 npm 包后在任意 Hexo 站点使用。
+
+[在线预览](https://lovemiaow.github.io/hexo-theme-lovemiaow/)
 
 - [炫酷页面](https://blog.lovemaiow.top/)
 
