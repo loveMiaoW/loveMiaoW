@@ -46,6 +46,12 @@ Two steps to understand how a system works:
 
 [在线预览](https://lovemiaow.github.io/hexo-theme-lovemiaow/)
 
+- [loveMiaoW](https://github.com/loveMiaoW/loveMiaoW.github.io)
+
+我的博客所有代码都在这里，文章都是 .md，使用 [hexo-theme-lovemiaow](https://github.com/loveMiaoW/hexo-theme-lovemiaow) 主题生成静态页面。
+侧边栏、归档、分类和标签都会根据文章自动生成，不需要手动维护。
+`master` 分支存放源码，推送到 GitHub 后由 Actions 自动构建并部署到 `main` 分支，再从 GitHub Pages 发布，不用自己买服务器。
+
 - [炫酷页面](https://blog.lovemaiow.top/)
 
 学习three.js，爬的[lusion](https://lusion.co/about)前端文件。
